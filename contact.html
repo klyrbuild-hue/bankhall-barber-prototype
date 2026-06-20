@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Find Us — Bankhall Barber Shop, Liverpool</title>
+  <meta name="description" content="Find Bankhall Barber Shop at 335 Stanley Road, Kirkdale, Liverpool L20 2AE. Open Mon–Fri 8–5:30, Sat 8–4. Walk-ins always welcome. Call +44 7758 826109." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Bankhall Barber Shop home">
+        Bankhall
+        <span>Barber Shop</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Find Us</a></li>
+      </ul>
+
+      <a href="contact.html" class="nav__badge">Walk In Welcome</a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero hero--sub" aria-label="Contact page hero">
+    <div class="container">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Get In Touch</span>
+        <h1 class="hero__title">
+          Come &amp; Find<br /><em>Us.</em>
+        </h1>
+        <p class="hero__sub">
+          We're at 335 Stanley Road, Kirkdale — easy to find, always open early, and walk-ins are always welcome.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT MAIN ====== -->
+  <section class="section section--cream" aria-label="Contact details and form">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info + Hours -->
+        <div class="contact-info">
+          <h2 class="section-title" style="color: var(--green); margin-bottom: 28px;">Where to Find Us</h2>
+
+          <div class="contact-detail">
+            <span class="contact-detail__icon">📍</span>
+            <div>
+              <span class="contact-detail__label">Address</span>
+              <span class="contact-detail__value">
+                335 Stanley Road<br />
+                Kirkdale<br />
+                Liverpool L20 2AE
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-detail__icon">📞</span>
+            <div>
+              <span class="contact-detail__label">Phone</span>
+              <span class="contact-detail__value">
+                <a href="tel:+447758826109">+44 7758 826109</a>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-detail__icon">📸</span>
+            <div>
+              <span class="contact-detail__label">Instagram</span>
+              <span class="contact-detail__value">
+                <a href="#" style="color: var(--amber-dark);">@bankhallbarber</a>
+              </span>
+            </div>
+          </div>
+
+          <!-- Hours Table -->
+          <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--green); margin: 32px 0 14px;">Opening Hours</h3>
+
+          <table class="hours-table" aria-label="Opening hours">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>8:00 AM – 5:30 PM</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>8:00 AM – 5:30 PM</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>8:00 AM – 5:30 PM</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>8:00 AM – 5:30 PM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>8:00 AM – 5:30 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>8:00 AM – 4:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td class="closed">Closed</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="walkin-note">
+            <strong>Walk-ins always welcome — no appointment needed.</strong>
+            Just come in during opening hours and we'll fit you in. We open early so you can get sorted before work if needed.
+          </div>
+        </div>
+
+        <!-- RIGHT: Contact Form -->
+        <div>
+          <h2 class="section-title" style="color: var(--green); margin-bottom: 10px;">Send Us a Message</h2>
+          <p style="font-size: 0.9rem; font-weight: 300; color: var(--text-light); margin-bottom: 28px;">
+            Got a question? Drop us a message below and we'll get back to you as soon as we can.
+          </p>
+
+          <div id="form-success" class="form-success" role="alert">
+            Thanks for getting in touch! We'll get back to you soon. In the meantime, feel free to just walk in — no appointment needed.
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g. John Smith"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="enquiry-type">Enquiry Type</label>
+              <select id="enquiry-type" name="enquiry-type">
+                <option value="" disabled selected>Select an option…</option>
+                <option value="general">General Enquiry</option>
+                <option value="services">Services &amp; Prices</option>
+                <option value="hours">Opening Hours</option>
+                <option value="directions">Getting Here</option>
+                <option value="other">Something Else</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="What would you like to know?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--amber" style="align-self: flex-start;">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MAP PLACEHOLDER ====== -->
+  <div style="background: var(--green); height: 220px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px;" aria-label="Map placeholder">
+    <span style="font-size: 2.5rem;">🗺️</span>
+    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; font-weight: 300; text-align: center;">
+      335 Stanley Road, Kirkdale, Liverpool L20 2AE<br />
+      <a href="https://maps.google.com/?q=335+Stanley+Road+Kirkdale+Liverpool+L20+2AE" target="_blank" rel="noopener noreferrer" style="color: var(--amber); font-weight: 600;">Open in Google Maps →</a>
+    </p>
+  </div>
+
+  <!-- ====== CTA BANNER ====== -->
+  <section class="section section--amber cta-banner" aria-label="Call to action">
+    <div class="container">
+      <span class="section-label">Stanley Road, Kirkdale</span>
+      <h2 class="cta-banner__title">We're Open Early — Come In</h2>
+      <p class="cta-banner__sub">
+        No fuss, no booking. Monday to Friday from 8 in the morning, Saturdays too.<br />
+        Walk through the door and we'll take care of the rest.
+      </p>
+      <a href="services.html" class="btn btn--outline-green">See Our Prices</a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Bankhall Barber Shop</div>
+          <p class="footer__brand-desc">Your trusted community barber on Stanley Road, Kirkdale. Serving Liverpool families and regulars with quality cuts at honest prices.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Prices</a></li>
+            <li><a href="contact.html">Contact &amp; Hours</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <div class="footer__hours-mini">
+            <span><span>Mon – Fri</span><span>8 AM – 5:30 PM</span></span>
+            <span><span>Saturday</span><span>8 AM – 4 PM</span></span>
+            <span><span>Sunday</span><span class="closed-txt">Closed</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Bankhall Barber Shop · 335 Stanley Road, Kirkdale, Liverpool L20 2AE</span>
+        <span>+44 7758 826109</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

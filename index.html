@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bankhall Barber Shop — Liverpool's Local Barber</title>
+  <meta name="description" content="Bankhall Barber Shop on Stanley Road, Kirkdale, Liverpool. Quality men's cuts, fades, and shaves at honest prices. Walk-ins always welcome." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Bankhall Barber Shop home">
+        Bankhall
+        <span>Barber Shop</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Find Us</a></li>
+      </ul>
+
+      <a href="contact.html" class="nav__badge">Walk In Welcome</a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" aria-label="Welcome">
+    <div class="container">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Stanley Road, Kirkdale · Liverpool</span>
+        <h1 class="hero__title">
+          Your Local<br /><em>Barber.</em>
+        </h1>
+        <p class="hero__sub">
+          Trusted by families and regulars on Stanley Road for years. Great cuts, honest prices, and a proper friendly welcome every time you walk through the door.
+        </p>
+        <div class="hero__ctas">
+          <a href="services.html" class="btn btn--amber">Our Services</a>
+          <a href="contact.html" class="btn btn--outline-white">Find Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== INFO STRIP ====== -->
+  <div class="info-strip" aria-label="Quick info">
+    <div class="container">
+      <div class="info-strip__inner">
+        <div class="info-item">
+          <span class="info-item__icon">📍</span>
+          <span class="info-item__label">Address</span>
+          <span class="info-item__value">335 Stanley Road, Kirkdale</span>
+        </div>
+        <div class="info-item">
+          <span class="info-item__icon">📞</span>
+          <span class="info-item__label">Phone</span>
+          <span class="info-item__value">+44 7758 826109</span>
+        </div>
+        <div class="info-item">
+          <span class="info-item__icon">🕗</span>
+          <span class="info-item__label">Mon – Fri</span>
+          <span class="info-item__value">8:00 AM – 5:30 PM</span>
+        </div>
+        <div class="info-item">
+          <span class="info-item__icon">🕗</span>
+          <span class="info-item__label">Saturday</span>
+          <span class="info-item__value">8:00 AM – 4:00 PM</span>
+        </div>
+        <div class="info-item">
+          <span class="info-item__icon">🚫</span>
+          <span class="info-item__label">Sunday</span>
+          <span class="info-item__value" style="color:var(--red);">Closed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== FEATURED SERVICES ====== -->
+  <section class="section section--cream" aria-label="Featured services">
+    <div class="container">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Sharp Cuts, Fair Prices</h2>
+      <p class="section-sub">Everything you need, nothing you don't. Old-school craft at community prices — the way it should be.</p>
+
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-card__icon">✂️</div>
+          <div class="service-card__name">Men's Haircut</div>
+          <div class="service-card__desc">A clean, fresh cut tailored to your style. Every time, without fail.</div>
+          <div class="service-card__price">£10</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">💈</div>
+          <div class="service-card__name">Skin Fade</div>
+          <div class="service-card__desc">Precision fades that blend perfectly — from low to high, we've got you covered.</div>
+          <div class="service-card__price">£12</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">🧔</div>
+          <div class="service-card__name">Hair + Beard Combo</div>
+          <div class="service-card__desc">The full look — cut and beard together at a price that makes sense.</div>
+          <div class="service-card__price">£16</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">👶</div>
+          <div class="service-card__name">Kids Cut</div>
+          <div class="service-card__desc">Patient, friendly cuts for little ones. Families welcome — always.</div>
+          <div class="service-card__price">£8</div>
+        </div>
+      </div>
+
+      <div style="margin-top: 40px; text-align: center;">
+        <a href="services.html" class="btn btn--outline-green">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT SNIPPET ====== -->
+  <section class="section section--cream" style="background: var(--cream-dark);" aria-label="About us">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <span class="about-img__emoji">💈</span>
+        </div>
+        <div class="about-text">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title" style="color: var(--green);">Part of Stanley Road Since Day One</h2>
+          <p>
+            Bankhall Barber Shop has been a fixture on Stanley Road for years — a place where regulars walk in without an appointment and leave looking their best. We're not a chain, not a fancy salon. We're your local barber.
+          </p>
+          <p>
+            Families bring their kids here. Lads come back week after week. People who've moved out of the area still make the trip back because they haven't found anywhere quite like it. That's the kind of loyalty you earn by being genuine, fair, and good at what you do.
+          </p>
+          <p>
+            We take pride in every cut — whether it's a tenner trim or a full hot towel shave. You'll always get a proper welcome and honest work for a fair price.
+          </p>
+          <a href="about.html" class="btn btn--outline-green" style="margin-top: 10px;">Our Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== REVIEWS STRIP ====== -->
+  <section class="section section--dark" aria-label="Customer reviews">
+    <div class="container">
+      <span class="section-label">What People Say</span>
+      <h2 class="section-title">Loved by the Community</h2>
+
+      <div class="reviews-grid" style="margin-top: 40px;">
+        <div class="review-card fade-in">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Very friendly service — always feel welcome from the moment you walk in. Wouldn't go anywhere else for my cut."</p>
+          <div class="review-card__author">— Local Regular, Kirkdale</div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Great prices and brilliant results. Quick and skilful — in and out in no time but the cut looks ace. Ten quid for a top haircut, can't beat it."</p>
+          <div class="review-card__author">— Stanley Road Regular</div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">"Bring my son here every few weeks. The lads are patient, brilliant with kids, and never make you feel rushed. Proper community barber."</p>
+          <div class="review-card__author">— Liverpool L20 Dad</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA BANNER ====== -->
+  <section class="section section--amber cta-banner" aria-label="Call to action">
+    <div class="container">
+      <span class="section-label">No Appointment Needed</span>
+      <h2 class="cta-banner__title">Walk Ins Always Welcome</h2>
+      <p class="cta-banner__sub">
+        Just come in — Mon to Fri 8 AM – 5:30 PM, Saturday 8 AM – 4 PM.<br />
+        335 Stanley Road, Kirkdale, Liverpool L20 2AE.
+      </p>
+      <a href="contact.html" class="btn btn--outline-green">Get Directions &amp; Hours</a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Bankhall Barber Shop</div>
+          <p class="footer__brand-desc">Your trusted community barber on Stanley Road, Kirkdale. Serving Liverpool families and regulars with quality cuts at honest prices.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Prices</a></li>
+            <li><a href="contact.html">Contact &amp; Hours</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <div class="footer__hours-mini">
+            <span><span>Mon – Fri</span><span>8 AM – 5:30 PM</span></span>
+            <span><span>Saturday</span><span>8 AM – 4 PM</span></span>
+            <span><span>Sunday</span><span class="closed-txt">Closed</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Bankhall Barber Shop · 335 Stanley Road, Kirkdale, Liverpool L20 2AE</span>
+        <span>+44 7758 826109</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
